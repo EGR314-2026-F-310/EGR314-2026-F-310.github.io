@@ -2,9 +2,7 @@
 title: Project Resources
 ---
 
-## Schematic Images
+## Zip Files for SubSystems 
 
-## PCB Images
-
-## Zip files 
+[Motor and Controls] 
 
