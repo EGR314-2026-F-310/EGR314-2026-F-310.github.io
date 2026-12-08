@@ -67,3 +67,25 @@ Bottom Layer
 ## Motor Control Subsystem 
 
 ![MOT](ENZOPCB.png)
+
+# Lessons Learned 
+
+1. Since we’re working on a lot of these things for the first time, it is important to have a backup plan that is simple and achievable with less time.
+2. It is important to have a timeline, especially accounting for things that may go wrong.
+3. It is crucial that members communicate frequently, especially in person.
+4. No member should be overworked; work should be delegated between people.
+5. Any important problems that arise should be addressed as soon as possible. Letting problems linger can make them worse.
+6. Members should divide work based on their strengths and interests; this will make it more likely for them to succeed.
+7. Extra electrical components should always be ordered.
+8. When components arrive, they should be tested as early as possible to ensure they work. If not, replacements/alternativee should be ordered.
+9. Members should agree on a minimum viable product if they try to be ambitious with their project. This works in conjunction with having a backup plan.
+10. It is important to hold members accountable if they do not pull their weight in the project. This can be in the form of confronting them and making an improvement plan.
+
+
+# Future Student Reflection 
+1. Students should brush up on their electrical circuit knowledge, as it may have been a semester or two since they worked heavily with complicated circuits.
+2. Students should identify what they were good at in EGR 304 and either try to expand upon those skills or learn other skills to support what they’re good at.
+3. Students should identify after EGR 304 if they are compatible with their team, as they will likely have the opportunity to work with the same people again.
+4. Students should create space in their schedule to work with their team outside of class, and find an area to do so (probably Peralta lab)
+5. Students should learn or have someone on their team that has experience in CAD, as it is an easy way to make their project look more impressive compared to the     other projects that consist of purely electrical engineers.
+
