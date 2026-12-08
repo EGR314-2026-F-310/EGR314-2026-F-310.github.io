@@ -1,9 +1,23 @@
 ---
-title: Project Reflection
+title: Project Design and Results Reflection
 ---
 
-## Header
+# PCB Designs 
 
-Add Final report content!
+## Power Distribution and Central Processing PCB Layers 
 
-To get this to appear, rename the file type back to ".md"
+Top Layer 
+
+![Top](314PCBTOP.png)
+
+Inner Copper Layer 1
+
+![2nd](PCB2NDVIEW.png)
+
+Inner Copper Layer 2
+
+![3rd](314PCB3RD.png)
+
+Bottom Layer
+
+![Bot](314PCBBOT.png)
