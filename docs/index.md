@@ -14,7 +14,7 @@ Professor Suo<br>
   <img src="EGR314_PipeCrawler.png" alt="Alt text" width="600" />
 </kbd>
 
-Jaeger Pipe Crawler at ASU's Innovation Showcase - Fall 2026
+[Jaeger Pipe Crawler at ASU's Innovation Showcase - Fall 2026](Team 314 Poster Design.pdf)
 
 
 
