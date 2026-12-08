@@ -2,7 +2,14 @@
 title: Project Design and Results Reflection
 ---
 
-The project has been split into three main boards: Power distribution and chip processing, motor control and camera/IR. The largest of the three boards provides regulated power to the other two, and also has additional female headers through which +5V and +3.3 are accessible as well. The motor control board serves to communicate with the ESP32 so that the motor can appropriately turn on and off when the ESP32 receives a signal via Bluetooth. The combined Camera/IR sensor operates somewhat more independently, where the camera is sent out via the tether to the user laptop. The IR still remains connected to the ESP32 for further processing. 
+# General Functionality
+
+The project has been split into three main boards: Power distribution and chip processing, motor control and camera/IR. The largest of the three boards provides regulated power to the other two, and also has additional female headers through which +5V and +3.3 are accessible as well. The motor control board serves to communicate with the ESP32 so that the motor can appropriately turn on and off when the ESP32 receives a signal via Bluetooth. The combined Camera/IR sensor operates somewhat more independently, where the camera is sent out via the tether to the user laptop. The IR still remains connected to the ESP32 for further processing. In this case, the independent camera subsystem allows for live feedback to the user, allowing them to see any irregularities within the pipe. The IR provides numerical feedback on the potential distance to a blockage. The motor control subsystem allows for the user to more accurately control the crawler without accidentally providing the wrong input, i.e. when they need the crawler to remain stationary without accidentally moving forward or back. 
+
+# Decision Making Process
+
+Each subsystem was split up between group members depending on their individual strengths as well as foresight into how each board could appropriately fit within the crawler. For instance, the board housing power distribution and chip processing was designed in such as way that it could fit alongside the battery in the middle compartment of the crawler, which reduces the need for a thicker tether trailing behind. Other boards were inherently smaller, however required more crucial integration into the 3D printed model. The camera needed a specific housing built into the general shape of the crawler and the motor control board required a closer proximity to the rear wheels. 
+
 
 # Schematic Layout
 
