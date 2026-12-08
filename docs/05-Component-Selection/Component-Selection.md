@@ -139,4 +139,4 @@ As similar as these three different models can be, we choose option 2 (SER0046) 
 |Power Supply|Battery Pack Wall Charger|N/A|$11.69|1|
 |Processing|Microcontroller|ESP32-C6-WROOM-1-N8|$5.55|3|
 
-The total for parts ordered is $222.78.
+The total for parts ordered is $222.78, and the Bill of Materials can be found [here](https://docs.google.com/spreadsheets/d/17-h3-B-U7RBYy3IFKBT-5yt2veLQ9g68cd9-Pc72uII/edit?gid=0#gid=0)
