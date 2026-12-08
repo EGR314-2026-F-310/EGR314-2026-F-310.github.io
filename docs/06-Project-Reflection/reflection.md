@@ -1,6 +1,9 @@
 ---
 title: Project Design and Results Reflection
 ---
+# Schematic Layout
+
+
 
 # PCB Designs 
 
