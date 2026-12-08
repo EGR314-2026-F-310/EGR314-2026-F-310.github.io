@@ -3,6 +3,25 @@ title: Project Design and Results Reflection
 ---
 # Schematic Layout
 
+## Power In 
+
+![PIN](POIN.png)
+
+## 3.3V Regulator
+
+![REG2](REG2.png)
+
+## 5.0V Regulator 
+
+![REG1](REG1.png)
+
+## ESP32S3-WROOM-2 
+
+![CHIP](CHIP.png)
+
+## Power Out 
+
+![POUT](POOUT.png)
 
 
 # PCB Designs 
