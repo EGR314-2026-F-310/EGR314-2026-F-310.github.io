@@ -9,7 +9,14 @@ Fall - 2026<br>
 <font size="4">Arizona State University<br>
 **EGR 314**<br>
 Professor Suo<br>
-  
+
+<kbd>
+  <img src="EGR314_PipeCrawler.png" alt="Alt text" width="600" />
+</kbd>
+
+Jaeger Pipe Crawler at ASU's Innovation Showcase - Fall 2026
+
+
 
 </center>
 
