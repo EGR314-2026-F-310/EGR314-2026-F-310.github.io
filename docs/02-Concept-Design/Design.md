@@ -64,6 +64,8 @@ Body Type:
 	
   The body type of the device was our last category to rank since we came to the decision that the other three categories were both more important and influenced what body type we could choose. Our first idea was the spring linked design which took inspiration from long buses that have a linkage between their two carriages that allow them to turn corners. This would grant us more room for our electronics while still being able to take tight turns. Our second idea was the pill body, which just consists of a small tube like form that minimizes the space our electronics inhabit within the pipe.
 
+# Methodology
+Our decision-making process consisted of first ranking the ideas we came up with, then comparing the top choices for the categories we created to see if they would be viable with each other. An example would be our traversal method. In our ranking, the pushrod method ranked higher than powered wheels. But ultimately, we didn’t think the pushrod would be innovative enough for this project.
 
 **Video Presentation of Concepts Generated**
 
@@ -77,5 +79,8 @@ Team 310 Presentation:
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
     allowfullscreen>
 </iframe>
+
+## Final Decision
+The finalized design implemented motor driven wheels instead of the pushrod design. This decision was made in order to simplify the design alongside spatial concerns within the pipe. The camera as a fault detection subsystem was maintained due to the possibility of live camera feedback. The live feedback allows for the user to see real-time updates on the state of the pipe's interior, while using an IR only creates ambiguity on what is blocking the pipe, how to dislodge it and if the pipe crawler can find a way forward. Wheel encoders proved more difficult to add on to the wheels selected, however a tether is necessary to relay data back to the user. Since the tether is required it proves beneficial to use this to track the distance travel by the crawler. Finally, our body style selected for the final deliverable still remained a snake-like device with spring linkages. 
 
 
