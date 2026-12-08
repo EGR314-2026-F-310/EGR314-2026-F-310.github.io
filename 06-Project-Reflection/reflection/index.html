@@ -903,9 +903,31 @@
 <h1 id="general-functionality">General Functionality</h1>
 <p>The project has been split into three main boards: Power distribution and chip processing, motor control and camera/IR. The largest of the three boards provides regulated power to the other two, and also has additional female headers through which +5V and +3.3 are accessible as well. The motor control board serves to communicate with the ESP32 so that the motor can appropriately turn on and off when the ESP32 receives a signal via Bluetooth. The combined Camera/IR sensor operates somewhat more independently, where the camera is sent out via the tether to the user laptop. The IR still remains connected to the ESP32 for further processing. In this case, the independent camera subsystem allows for live feedback to the user, allowing them to see any irregularities within the pipe. The IR provides numerical feedback on the potential distance to a blockage. The motor control subsystem allows for the user to more accurately control the crawler without accidentally providing the wrong input, i.e. when they need the crawler to remain stationary without accidentally moving forward or back. </p>
 <h1 id="decision-making-process">Decision Making Process</h1>
-<p>Each subsystem was split up between group members depending on their individual strengths as well as foresight into how each board could appropriately fit within the crawler. For instance, the board housing power distribution and chip processing was designed in such as way that it could fit alongside the battery in the middle compartment of the crawler, which reduces the need for a thicker tether trailing behind. Other boards were inherently smaller, however required more crucial integration into the 3D printed model. The camera needed a specific housing built into the general shape of the crawler and the motor control board required a closer proximity to the rear wheels. </p>
+<p>Each subsystem was split up between group members depending on their individual strengths as well as foresight into how each board could appropriately fit within the crawler. For instance, the board housing power distribution and chip processing was designed in such as way that it could fit alongside the battery in the middle compartment of the crawler, which reduces the need for a thicker tether trailing behind. Other boards were inherently smaller; however, they required more crucial integration into the 3D-printed model. The camera needed a specific housing built into the general shape of the crawler and the motor control board required a closer proximity to the rear wheels. </p>
 <h1 id="version-20-discussion">Version 2.0 Discussion</h1>
 <p>One of the core improvements that could be made to the board design would be to include an additional button to allow the serial programmer for the chip to enter boot mode. There were significant difficulties in prepping the ESP32S3 for code flashes. This debug process was lengthy and efforts could have been redirected elsewhere. Additionally, a different transistor setup for the motor control board's H-Bridge setup would be useful, as the original design had to be circumvented. A different camera that could be wired directly to the same chip could be useful as well so that this information could be communicated wirelessly, however this would require a more robust chip than the S3 model</p>
+<p>An improvement we could make to our communication architecture would be to add more information sent back to the user, especially for debugging. If we could find a way to report back to the user currents and voltages going through the system. It would be very useful for debugging electrical issues. Since we spent a lot of time on the project worrying about the processing power on the one ESP32 we were planning on using, it may have been wise to divide the labor between two ESP32’s instead. We could have given one ESP32 the task of processing information from the camera and IR receiver. And another ESP32 the task of receiving controls for the drivetrain and servo systems.</p>
+<h1 id="lessons-learned">Lessons Learned</h1>
+<ol>
+<li>Since we’re working on a lot of these things for the first time, it is important to have a backup plan that is simple and achievable with less time.</li>
+<li>It is important to have a timeline, especially accounting for things that may go wrong.</li>
+<li>It is crucial that members communicate frequently, especially in person.</li>
+<li>No member should be overworked; work should be delegated between people.</li>
+<li>Any important problems that arise should be addressed as soon as possible. Letting problems linger can make them worse.</li>
+<li>Members should divide work based on their strengths and interests; this will make it more likely for them to succeed.</li>
+<li>Extra electrical components should always be ordered.</li>
+<li>When components arrive, they should be tested as early as possible to ensure they work. If not, replacements/alternativee should be ordered.</li>
+<li>Members should agree on a minimum viable product if they try to be ambitious with their project. This works in conjunction with having a backup plan.</li>
+<li>It is important to hold members accountable if they do not pull their weight in the project. This can be in the form of confronting them and making an improvement plan.</li>
+</ol>
+<h1 id="recommendations-for-future-students">Recommendations for Future Students</h1>
+<ol>
+<li>Students should brush up on their electrical circuit knowledge, as it may have been a semester or two since they worked heavily with complicated circuits.</li>
+<li>Students should identify what they were good at in EGR 304 and either try to expand upon those skills or learn other skills to support what they’re good at.</li>
+<li>Students should identify after EGR 304 if they are compatible with their team, as they will likely have the opportunity to work with the same people again.</li>
+<li>Students should create space in their schedule to work with their team outside of class, and find an area to do so (probably Peralta lab)</li>
+<li>Students should learn or have someone on their team that has experience in CAD, as it is an easy way to make their </li>
+</ol>
 <h1 id="schematic-layout">Schematic Layout</h1>
 <h2 id="power-in">Power In</h2>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../POIN.png" data-desc-position="bottom"><img alt="PIN" src="../POIN.png"></a></p>
@@ -933,27 +955,6 @@
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../ALESPCB.png" data-desc-position="bottom"><img alt="Cam" src="../ALESPCB.png"></a></p>
 <h2 id="motor-control-subsystem">Motor Control Subsystem</h2>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../ENZOPCB.png" data-desc-position="bottom"><img alt="MOT" src="../ENZOPCB.png"></a></p>
-<h1 id="lessons-learned">Lessons Learned</h1>
-<ol>
-<li>Since we’re working on a lot of these things for the first time, it is important to have a backup plan that is simple and achievable with less time.</li>
-<li>It is important to have a timeline, especially accounting for things that may go wrong.</li>
-<li>It is crucial that members communicate frequently, especially in person.</li>
-<li>No member should be overworked; work should be delegated between people.</li>
-<li>Any important problems that arise should be addressed as soon as possible. Letting problems linger can make them worse.</li>
-<li>Members should divide work based on their strengths and interests; this will make it more likely for them to succeed.</li>
-<li>Extra electrical components should always be ordered.</li>
-<li>When components arrive, they should be tested as early as possible to ensure they work. If not, replacements/alternativee should be ordered.</li>
-<li>Members should agree on a minimum viable product if they try to be ambitious with their project. This works in conjunction with having a backup plan.</li>
-<li>It is important to hold members accountable if they do not pull their weight in the project. This can be in the form of confronting them and making an improvement plan.</li>
-</ol>
-<h1 id="future-student-reflection">Future Student Reflection</h1>
-<ol>
-<li>Students should brush up on their electrical circuit knowledge, as it may have been a semester or two since they worked heavily with complicated circuits.</li>
-<li>Students should identify what they were good at in EGR 304 and either try to expand upon those skills or learn other skills to support what they’re good at.</li>
-<li>Students should identify after EGR 304 if they are compatible with their team, as they will likely have the opportunity to work with the same people again.</li>
-<li>Students should create space in their schedule to work with their team outside of class, and find an area to do so (probably Peralta lab)</li>
-<li>Students should learn or have someone on their team that has experience in CAD, as it is an easy way to make their project look more impressive compared to the     other projects that consist of purely electrical engineers.</li>
-</ol>
 
 
 
