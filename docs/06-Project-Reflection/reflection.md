@@ -25,7 +25,7 @@ title: Project Design and Results Reflection
 
 ## Motor Subsystem
 
-
+![MOT](ENZOSCH.png)
 
 # PCB Designs 
 
