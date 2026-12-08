@@ -1,13 +1,10 @@
 ---
 title: Welcome
-tags:
-- tag1
-- tag2
 ---
 <center>
 <font size="8">Jaeger Pipe Inspection <br>
 <font size="5">Team 310<br>
-**Submission: Septemeber, 15, 2026**<br>
+**Submission: December, 07, 2026**<br>
 Fall - 2026<br>
 <font size="4">Arizona State University<br>
 **EGR 314**<br>
