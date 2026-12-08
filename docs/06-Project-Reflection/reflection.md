@@ -21,3 +21,11 @@ Inner Copper Layer 2
 Bottom Layer
 
 ![Bot](314PCBBOT.png)
+
+## Camera and IR Subsystem  
+
+![Cam](ALESPCB.png)
+
+## Motor Control Subsystem 
+
+![MOT](ENZOPCB.png)
